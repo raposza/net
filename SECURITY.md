@@ -1,7 +1,7 @@
 <!-- Author Claude/bentzn -->
 # Security
 
-Reviewed 2026-10-18 for v0.10.1.
+Reviewed 2026-12-09 for v0.10.2.
 
 ## Reporting a vulnerability
 

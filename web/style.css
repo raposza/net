@@ -170,6 +170,17 @@ section > h2:first-child {
   letter-spacing: .06em;
 }
 
+/* The card at the top: when the publication on screen was made. */
+.updatedcard .latestbox {
+  margin: 0;
+}
+
+.updated {
+  font-family: var(--rz-font-mono);
+  font-size: calc(var(--rz-font-size-title) * 1.4);
+  font-weight: 700;
+}
+
 .latest {
   font-family: var(--rz-font-mono);
   font-size: calc(var(--rz-font-size-title) * 2);

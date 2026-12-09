@@ -4,6 +4,12 @@
 Releases before 0.2.0 carried no version and no tag; their history is the commit
 log.
 
+## 0.10.2 - 2026-12-09
+
+- The page shows when the publication on screen was made, as "Last updated"
+  with its date and time in UTC, in a card of its own at the top, above Splice.
+  It is `publishedAt` of `GET /api/v1/status`, which the page already reads.
+
 ## 0.10.1
 
 - The production page no longer shows an empty environment bar. The bar's

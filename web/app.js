@@ -547,8 +547,15 @@ function renderVersion(status) {
   node.hidden = false;
 }
 
+/* When the publication on screen was made, at the top of the page. */
+function renderUpdated(status) {
+  document.getElementById("updated").textContent =
+    isNone(status.publishedAt) ? "-" : shortTime(status.publishedAt) + " UTC";
+}
+
 function renderStatus(status) {
   renderVersion(status);
+  renderUpdated(status);
   const claimed = status.environment;
   const guessed = envFromHost();
   if (claimed && claimed !== guessed) {
