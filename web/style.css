@@ -177,7 +177,7 @@ section > h2:first-child {
 
 .updated {
   font-family: var(--rz-font-mono);
-  font-size: calc(var(--rz-font-size-title) * 1.4);
+  font-size: var(--rz-font-size-small);
   font-weight: 700;
 }
 

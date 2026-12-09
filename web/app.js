@@ -550,7 +550,7 @@ function renderVersion(status) {
 /* When the publication on screen was made, at the top of the page. */
 function renderUpdated(status) {
   document.getElementById("updated").textContent =
-    isNone(status.publishedAt) ? "-" : shortTime(status.publishedAt) + " UTC";
+    isNone(status.publishedAt) ? "-" : String(status.publishedAt).replace("T", " ").substring(0, 19) + " UTC";
 }
 
 function renderStatus(status) {

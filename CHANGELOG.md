@@ -4,6 +4,10 @@
 Releases before 0.2.0 carried no version and no tag; their history is the commit
 log.
 
+## 0.10.3 - 2026-12-09
+
+- "Last updated" shows the time to the second, and at the size of its label.
+
 ## 0.10.2 - 2026-12-09
 
 - The page shows when the publication on screen was made, as "Last updated"
